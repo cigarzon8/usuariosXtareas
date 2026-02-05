@@ -1,0 +1,14 @@
+name: openatlas
+recipe: lamp
+config:
+  webroot: .
+  php: '8.1'
+services:
+  database:
+    type: mysql
+    creds:
+      user: lamp
+      password: lamp
+      database: openatlas
+    init:
+      - database.sql
